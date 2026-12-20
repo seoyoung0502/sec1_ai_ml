@@ -1,0 +1,11 @@
+# 3D motion correction and preview
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+viser==1.1.1
+
+# Keypoint extraction from video
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+pytubefix==11.3.0
+tqdm==4.67.1
